@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Overgrips">
+  <rect width="640" height="480" fill="#0d2138"/>
+  <rect x="150" y="120" width="90" height="250" rx="18" fill="#14b8a6"/>
+  <rect x="275" y="100" width="90" height="270" rx="18" fill="#c8f542"/>
+  <rect x="400" y="120" width="90" height="250" rx="18" fill="#38bdf8"/>
+  <path d="M165 160h60M165 200h60M290 150h60M290 190h60M415 160h60M415 200h60" stroke="#071422" stroke-width="6"/>
+</svg>

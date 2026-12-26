@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Pala de iniciación">
+  <rect width="640" height="480" fill="#0d2138"/>
+  <ellipse cx="320" cy="190" rx="120" ry="140" fill="#123152" stroke="#14b8a6" stroke-width="10"/>
+  <circle cx="290" cy="170" r="10" fill="#c8f542"/><circle cx="330" cy="170" r="10" fill="#c8f542"/>
+  <circle cx="310" cy="210" r="10" fill="#c8f542"/><circle cx="350" cy="210" r="10" fill="#c8f542"/>
+  <rect x="300" y="320" width="40" height="110" rx="12" fill="#c8f542"/>
+</svg>
