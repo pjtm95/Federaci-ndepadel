@@ -633,7 +633,7 @@ function addCats(tid, prizes) {
   };
 }
 
-const copaCats = addCats(copaId, [45000, 6000, 12000, 4000, 5000, 1500]);
+const copaCats = addCats(copaId, [30000, 6000, 12000, 4000, 5000, 1500]);
 const indCats = addCats(independenciaId, [20000, 4000, 8000, 2500, 3000, 1000]);
 const openCats = addCats(openId, [30000, 5000, 10000, 3000, 4000, 1200]);
 
