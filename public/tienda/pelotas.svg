@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Tubo de pelotas">
+  <rect width="640" height="480" fill="#0d2138"/>
+  <rect x="230" y="70" width="180" height="340" rx="28" fill="#123152" stroke="#c8f542" stroke-width="8"/>
+  <circle cx="320" cy="175" r="48" fill="#d9f56a"/>
+  <circle cx="320" cy="250" r="48" fill="#c8f542"/>
+  <circle cx="320" cy="325" r="48" fill="#b6e034"/>
+  <path d="M292 175c18 10 38 10 56 0M292 250c18 10 38 10 56 0M292 325c18 10 38 10 56 0" fill="none" stroke="#0d2138" stroke-width="4"/>
+</svg>

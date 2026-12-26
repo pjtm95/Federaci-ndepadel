@@ -1,0 +1,2564 @@
+{
+  "generated_at": "2026-12-25",
+  "total_groups_processed": 7,
+  "total_unique_tournaments": 34,
+  "groups": [
+    {
+      "id": 1,
+      "name": "Copa Kia",
+      "date_range": {
+        "first_message": "2026-12-06",
+        "last_message": "2026-12-23"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_1.json"
+    },
+    {
+      "id": 2,
+      "name": "Comunidad Padel Club Honduras",
+      "date_range": {
+        "first_message": "2024-07-12 (primer mensaje real: 2025-07-22)",
+        "last_message": "2026-12-22"
+      },
+      "tournaments_found": 29,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_2.json"
+    },
+    {
+      "id": 3,
+      "name": "Geely Open - PST1 - PadelHaus",
+      "date_range": {
+        "first_message": "2026-07-23",
+        "last_message": "2026-08-02"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_3.json"
+    },
+    {
+      "id": 4,
+      "name": "Copa Caplin - Smash Padel",
+      "date_range": {
+        "first_message": "2025-12-06",
+        "last_message": "2025-12-23"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_4.json"
+    },
+    {
+      "id": 5,
+      "name": "Copa Toyota - Bounce",
+      "date_range": {
+        "first_message": "2025-09-16",
+        "last_message": "2025-11-23"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_5.json"
+    },
+    {
+      "id": 6,
+      "name": "Torneo Auto Excel OG",
+      "date_range": {
+        "first_message": "2025-08-27",
+        "last_message": "2025-09-07"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_6.json"
+    },
+    {
+      "id": 7,
+      "name": "Copa Atlántida",
+      "date_range": {
+        "first_message": "2025-07-27",
+        "last_message": "2025-08-14"
+      },
+      "tournaments_found": 1,
+      "json_file": "/workspace/fnph_data/torneos_whatsapp_7.json"
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "kia-hybrid-padel-cup-2026",
+      "name": "KIA Hybrid Padel Cup (Copa Kia 2026)",
+      "year": 2026,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-20",
+      "dates_text": "11–20 de diciembre de 2026 (10 días; Finales domingo 20 de diciembre)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Smash Padel Club",
+      "organizer": "Smash Padel Club",
+      "tour_circuit": null,
+      "format": "Fase de grupos + eliminatoria directa (desde 4tos de final: 2 de 3 sets completos con Starpoint)",
+      "registered_count": "8 categorías completas (5 masculinas, 3 femeninas)",
+      "entry_fee": null,
+      "categories": [
+        "1era Cat Masculino",
+        "2da Cat Masculino",
+        "3era Cat Masculino",
+        "4ta Cat Masculino",
+        "+40 Cat Masculino",
+        "1era Cat Femenino",
+        "2da Cat Femenino",
+        "3era Cat Femenino"
+      ],
+      "prize_purse_total_cash_hnl": 68000,
+      "prize_purse_notes": "L 68,000 en efectivo (L 44,500 a 1ros lugares + L 23,500 a 2dos lugares) + L 4,000 en Club Credits (CC) para 2dos lugares de 3era/4ta/+40 Masc y 3era Fem + premios en especies de co-patrocinadores + rifa estadía 3 días/2 noches en Casa Heru, Indura.",
+      "prizes_by_category": [
+        {
+          "category": "1era Cat Masculino",
+          "first_place_cash_hnl": 12000,
+          "second_place_cash_hnl": 6000
+        },
+        {
+          "category": "2da Cat Masculino",
+          "first_place_cash_hnl": 7000,
+          "second_place_cash_hnl": 3500
+        },
+        {
+          "category": "3era Cat Masculino",
+          "first_place_cash_hnl": 4000,
+          "second_place_cash_hnl": 2000,
+          "second_place_club_credits": 1000
+        },
+        {
+          "category": "4ta Cat Masculino",
+          "first_place_cash_hnl": 3000,
+          "second_place_cash_hnl": 1500,
+          "second_place_club_credits": 1000
+        },
+        {
+          "category": "+40 Cat Masculino",
+          "first_place_cash_hnl": 3000,
+          "second_place_cash_hnl": 1500,
+          "second_place_club_credits": 1000
+        },
+        {
+          "category": "1era Cat Femenino",
+          "first_place_cash_hnl": 8000,
+          "second_place_cash_hnl": 4000
+        },
+        {
+          "category": "2da Cat Femenino",
+          "first_place_cash_hnl": 4500,
+          "second_place_cash_hnl": 3000
+        },
+        {
+          "category": "3era Cat Femenino",
+          "first_place_cash_hnl": 3000,
+          "second_place_cash_hnl": 2000,
+          "second_place_club_credits": 1000
+        }
+      ],
+      "sponsors": [
+        "KIA",
+        "AFP Atlántida",
+        "Banco Atlántida",
+        "Leasing Atlántida",
+        "Subway",
+        "Bullpadel",
+        "Padel Gear",
+        "Nutrispot",
+        "Therafit",
+        "Casa Heru",
+        "Gel Azul",
+        "Cerveza Escorial",
+        "Estrella Galicia"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "1era Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Raúl Banegas",
+            "José Riso"
+          ],
+          "pair_b": [
+            "Pablo Tellier",
+            "Jeovany Sosa"
+          ],
+          "date": "2026-12-20",
+          "court": "KIA",
+          "time": "Turno 3 (desde 4:00 PM)"
+        },
+        {
+          "category": "2da Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Dowal Cedeño",
+            "Mario Cedeño"
+          ],
+          "pair_b": [
+            "Fernando Claros",
+            "Luis Geromini"
+          ],
+          "date": "2026-12-20",
+          "court": "Banco Atlántida",
+          "time": "Turno 3"
+        },
+        {
+          "category": "3era Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "David Rivas",
+            "Nick Hernandez"
+          ],
+          "pair_b": [
+            "Luis Geromini",
+            "Rafael Abadie"
+          ],
+          "date": "2026-12-20",
+          "court": "Banco Atlántida",
+          "time": "Turno 2"
+        },
+        {
+          "category": "4ta Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Pavel Baquis",
+            "Juan Pablo Franco"
+          ],
+          "pair_b": [
+            "Flavio Idiaquez",
+            "Carlos Burgos"
+          ],
+          "date": "2026-12-20",
+          "court": "AFP Atlántida",
+          "time": "Turno 2"
+        },
+        {
+          "category": "+40 Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Oscar Torlacoff",
+            "Omar Montaldo"
+          ],
+          "pair_b": [
+            "Alberto Lainez",
+            "Mario Cedeño"
+          ],
+          "date": "2026-12-20",
+          "court": "Banco Atlántida",
+          "time": "Turno 1"
+        },
+        {
+          "category": "1era Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Gloria Cruz",
+            "Sofia Clare"
+          ],
+          "pair_b": [
+            "Pamela Sierra",
+            "Ana Fortin"
+          ],
+          "date": "2026-12-20",
+          "court": "KIA",
+          "time": "Turno 2"
+        },
+        {
+          "category": "2da Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Sarah Serrano",
+            "Cristine Morales"
+          ],
+          "pair_b": [
+            "Belkis Osorio",
+            "Xiomara Guillen"
+          ],
+          "date": "2026-12-20",
+          "court": "KIA",
+          "time": "Turno 1"
+        },
+        {
+          "category": "3era Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Anabella Juarez",
+            "Antonella Juarez"
+          ],
+          "pair_b": [
+            "Lucia Lobo",
+            "Dixia Mossi"
+          ],
+          "date": "2026-12-20",
+          "court": "AFP Atlántida",
+          "time": "Turno 1"
+        }
+      ],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Instagram Post",
+          "url": "https://www.instagram.com/p/DhOADfnHbik/?hvrq=OGYwMWF5ZXdpZGE5"
+        },
+        {
+          "label": "Galería de fotos (Google Drive)",
+          "url": "https://drive.google.com/drive/folders/1mJ2xS6yVMDBAlqG_Z-Durl5E50fdza9a"
+        }
+      ],
+      "source_groups": [
+        "Copa Kia"
+      ],
+      "status": "completado",
+      "notes": "Los resultados/marcadores finales de los partidos del domingo 20 de diciembre no fueron publicados en texto dentro del chat exportado; sí constan todos los finalistas y premios oficiales."
+    },
+    {
+      "id": "pch-liga-men-sula-pro-2026",
+      "name": "Liga PCH Men 2026 – Sula Pro (1ra Edición)",
+      "year": 2026,
+      "start_date": "2026-10-19",
+      "end_date": "2026-12-05",
+      "dates_text": "Octubre – 5 de diciembre de 2026 (Semifinales 3 dic; Grandes Finales sábado 5 de diciembre)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras (Cancha Ficohsa)",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Liga masculina por parejas (hasta 15 cupos por categoría, sin restricción de sumatoria de puntos)",
+      "registered_count": "Hasta 15 parejas por categoría (3ra y 4ta cerradas)",
+      "entry_fee": null,
+      "categories": [
+        "1era Masculino",
+        "2da Masculino",
+        "3era Masculino",
+        "4ta Masculino"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Premios publicados en Instagram",
+      "prizes_by_category": [],
+      "sponsors": [
+        "Sula Pro",
+        "Ron Flor de Caña",
+        "Bullpadel",
+        "Paulaner",
+        "Beer Box",
+        "Ficohsa"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "1era Masculino",
+          "round": "Final",
+          "pair_a": [
+            "José Riso",
+            "Raúl Banegas"
+          ],
+          "pair_b": [
+            "Gabriel Zuniga",
+            "Darwin Fajardo"
+          ],
+          "date": "2026-12-05",
+          "court": "Ficohsa",
+          "time": "4:00 PM"
+        },
+        {
+          "category": "2da Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Luis Maradiaga",
+            "Douglas Sierra"
+          ],
+          "pair_b": [
+            "Raúl Suazo",
+            "Josué Palma"
+          ],
+          "date": "2026-12-05",
+          "court": "Ficohsa",
+          "time": "6:00 PM"
+        },
+        {
+          "category": "3era Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Leo Gutiérrez",
+            "Javi Lacayo"
+          ],
+          "pair_b": [
+            "David Rivas",
+            "Luis Geromini"
+          ],
+          "date": "2026-12-05",
+          "court": "Ficohsa",
+          "time": "2:00 PM"
+        },
+        {
+          "category": "4ta Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Josué Parada",
+            "Pavel Baquis"
+          ],
+          "pair_b": [
+            "Flavio Idiáquez",
+            "Carlos Burgos"
+          ],
+          "date": "2026-12-05",
+          "court": "Ficohsa",
+          "time": "12:30 PM"
+        }
+      ],
+      "other_notable_matchups": [
+        {
+          "category": "1era Masculino",
+          "round": "Semifinal",
+          "pair_a": [
+            "Gabriel Zuniga",
+            "Darwin Fajardo"
+          ],
+          "pair_b": [
+            "Josué Palma",
+            "Geova Sosa"
+          ],
+          "date": "2026-12-03",
+          "court": "Ficohsa",
+          "time": "1:00 PM"
+        },
+        {
+          "category": "1era Masculino",
+          "round": "Semifinal",
+          "pair_a": [
+            "José Riso",
+            "Raúl Banegas"
+          ],
+          "pair_b": [
+            "Alejandro Varela",
+            "Franklin García"
+          ],
+          "date": "2026-12-03",
+          "court": "Ficohsa",
+          "time": "9:00 PM"
+        },
+        {
+          "category": "2da Masculino",
+          "round": "Semifinal",
+          "pair_a": [
+            "Raúl Suazo",
+            "Josué Palma"
+          ],
+          "pair_b": [
+            "Juan Carlos Murillo",
+            "Antonio Álvarez"
+          ],
+          "date": "2026-12-03",
+          "court": "Ficohsa",
+          "time": "6:00 PM"
+        }
+      ],
+      "links": [
+        {
+          "label": "Resultados y Cuadros (Web App)",
+          "url": "https://ligapchmen.netlify.app"
+        },
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/liga-pch-men"
+        },
+        {
+          "label": "Instagram Finales",
+          "url": "https://www.instagram.com/p/DgkiRWsEZQD/?jplx=MWF4bHpweWN0bWM2bA=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Cuenta con dashboard web de resultados y cuadros (ligapchmen.netlify.app)."
+    },
+    {
+      "id": "pch-toyota-team-battle-2026",
+      "name": "Toyota Team Battle 2026",
+      "year": 2026,
+      "start_date": "2026-11-13",
+      "end_date": "2026-11-22",
+      "dates_text": "13–22 de noviembre de 2026 (Draft Night 11 nov; Semifinales 21 nov; Finales domingo 22 nov)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo por equipos (Élite con Draft en vivo por capitanes; Challenger equipos armados de 6 jugadores)",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Élite Masculino",
+        "Élite Femenino",
+        "Challenger Masculino"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Toyota"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/toyota-team-battle"
+        },
+        {
+          "label": "Galería de fotos (Google Drive)",
+          "url": "https://drive.google.com/drive/mobile/folders/1Xluy1_TN5oJC9Shj52-PLGl8H-jNSXxu"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DfCrd97HMNs/?vrfl=MTU4Z2JkaXNqZmtmMw=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Último torneo grande del año 2026 en Padel Club Honduras."
+    },
+    {
+      "id": "pch-americano-femenino-principiantes-nov-2026",
+      "name": "Americano Femenino de Principiantes PCH",
+      "year": 2026,
+      "start_date": "2026-11-05",
+      "end_date": "2026-11-05",
+      "dates_text": "Jueves 5 de noviembre de 2026 (7:30 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras (invitación por Mercy Cubas)",
+      "tour_circuit": null,
+      "format": "Americano individual rotativo",
+      "registered_count": null,
+      "entry_fee": "L 350",
+      "categories": [
+        "Femenino Principiantes"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Premios y clase con Coach José Riso",
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americanos-feriado-oct-2026",
+      "name": "Americanos de Feriado Morazánico PCH (40+ y B/C)",
+      "year": 2026,
+      "start_date": "2026-10-07",
+      "end_date": "2026-10-09",
+      "dates_text": "7 y 9 de octubre de 2026 (40+ el 7 oct; Chavas B/C y Chavos B/C el 9 oct)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americanos con parejas rotativas",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "40+",
+        "Femenino B/C",
+        "Masculino B/C"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [
+        {
+          "category": "40+ (7 de octubre)",
+          "champion": [
+            "Mario",
+            "Yanuario"
+          ],
+          "runner_up": null,
+          "third_place": null
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-liga-40-plus-2026",
+      "name": "Liga PCH 40+ 2026",
+      "year": 2026,
+      "start_date": null,
+      "end_date": "2026-10-03",
+      "dates_text": "Finales sábado 3 de octubre de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Liga 40+ por categorías (A+, A, B)",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "A+",
+        "A",
+        "B"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [
+        {
+          "category": "A+",
+          "champion": [
+            "David Chávez",
+            "Oscar Torlacoff"
+          ],
+          "runner_up": null,
+          "third_place": null
+        },
+        {
+          "category": "A",
+          "champion": [
+            "Rodrigo Soto",
+            "Yanuario Paz"
+          ],
+          "runner_up": null,
+          "third_place": null
+        },
+        {
+          "category": "B",
+          "champion": [
+            "Carlos Gutiérrez",
+            "Jeffry Carrasco"
+          ],
+          "runner_up": null,
+          "third_place": null
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Campeones de las 3 categorías confirmados oficialmente el 3/10/2026."
+    },
+    {
+      "id": "pch-padel-for-a-cause-voces-esperanza-2026",
+      "name": "Padel for a Cause – Torneo Relámpago Mixto a beneficio de Fundación Voces de Esperanza",
+      "year": 2026,
+      "start_date": "2026-09-26",
+      "end_date": "2026-09-27",
+      "dates_text": "26–27 de septiembre de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras / Fundación Voces de Esperanza",
+      "tour_circuit": null,
+      "format": "Torneo Relámpago Mixto benéfico",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Mixto"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Fundación Voces de Esperanza"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/mixto-a-beneficio-de-voces-de-esperanza-4648a8"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DdW3UTqHAw8/?stkn=cGFveXk4bGwyYnFk"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americano-femenino-15-sep-2026",
+      "name": "Americano Femenino PCH 15 de Septiembre (Reprogramado)",
+      "year": 2026,
+      "start_date": "2026-09-15",
+      "end_date": "2026-09-15",
+      "dates_text": "Programado para 15 de septiembre de 2026 (reprogramado ese mismo día)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano Femenino B y C",
+      "registered_count": null,
+      "entry_fee": "L 350 por jugadora",
+      "categories": [
+        "Femenino B y C"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/americano-femenino-15-septiembre"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "reprogramado",
+      "notes": "Anunciado como reprogramado el 15/9/2026 a las 11:53 AM."
+    },
+    {
+      "id": "intercity-challenge-40-plus-2026",
+      "name": "Intercity Challenge 40+ (1ra Edición: Tegucigalpa vs San Pedro Sula)",
+      "year": 2026,
+      "start_date": "2026-08-22",
+      "end_date": "2026-08-30",
+      "dates_text": "22–23 de agosto (Tegucigalpa) y 29–30 de agosto de 2026 (San Pedro Sula)",
+      "scope": "interciudad",
+      "country": "Honduras",
+      "city": "Tegucigalpa / San Pedro Sula",
+      "club_venue": "Padel Club Honduras (ida) y San Pedro Sula (vuelta)",
+      "organizer": "Padel Club Honduras / comunidad 40+ SPS",
+      "tour_circuit": null,
+      "format": "Competencia interciudad de 2 fines de semana / 4 días entre selecciones 40+ de Tegucigalpa y San Pedro Sula",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "40+"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [
+        {
+          "category": "40+ Interciudad",
+          "champion": [
+            "Equipo Tegucigalpa (Padel Club Honduras)"
+          ],
+          "runner_up": [
+            "Equipo San Pedro Sula"
+          ],
+          "third_place": null
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DceUSjanM4s/?igsi=MWI0MnE0bnJ4aGNuMw=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Campeón confirmado el 30/8/2026: Tegucigalpa (Padel Club Honduras)."
+    },
+    {
+      "id": "pch-liga-femenina-her-era-2026",
+      "name": "Liga Femenina PCH – Her Era (1ra Edición)",
+      "year": 2026,
+      "start_date": "2026-07-06",
+      "end_date": "2026-08-15",
+      "dates_text": "Julio – 15 de agosto de 2026 (Semifinales 13 ago; Finales sábado 15 de agosto)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Liga Femenina con fase de grupos, semifinales y finales",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Categoría A (Femenino)",
+        "Categoría B (Femenino)",
+        "Categoría C (Femenino)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Premios por categoría publicados en Instagram",
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/liga-femenina-pch---her-era"
+        },
+        {
+          "label": "Instagram Premios",
+          "url": "https://www.instagram.com/p/DaVuiE0nLgr/?igsh=MXEyOWZmMzRwaTdjbw=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "geely-open-pst1-padelhaus-2026",
+      "name": "Geely Open – PST1 (Master Geely Open)",
+      "year": 2026,
+      "start_date": "2026-07-24",
+      "end_date": "2026-08-02",
+      "dates_text": "24 de julio – 2 de agosto de 2026 (Cuartos 31 de julio; Finales domingo 2 de agosto)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "San Pedro Sula",
+      "club_venue": "PadelHaus / PadelHaus Jaragua (Cancha Estadio)",
+      "organizer": "PadelHaus / Atrium Sports",
+      "tour_circuit": "PST1 (Padel Series Tour)",
+      "format": "Fase de grupos + eliminatoria directa",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Masters (y demás categorías en hojas de inscripción/Tournify)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Sorteo de 1 noche de hospedaje para 2 personas en Indura Beach Resort con desayuno incluido.",
+      "prizes_by_category": [],
+      "sponsors": [
+        "Geely",
+        "Casa Jaar",
+        "Michelob Ultra",
+        "Indura Beach & Golf Resort",
+        "Tecnifibre",
+        "Atrium Sports",
+        "Comisariato Los Andes",
+        "Flying Fish"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "Masters",
+          "round": "Final",
+          "pair_a": [
+            "José Riso",
+            "Mariano Pellisari"
+          ],
+          "pair_b": [
+            "Chino Morales",
+            "Ivo Alaniz"
+          ],
+          "date": "2026-08-02",
+          "court": "Cancha Estadio (PadelHaus Jaragua)",
+          "time": null
+        }
+      ],
+      "other_notable_matchups": [
+        {
+          "category": "Masters",
+          "round": "Cuartos de Final",
+          "pair_a": [
+            "Icaza",
+            "Banegas"
+          ],
+          "pair_b": [
+            "Alaniz",
+            "Morales"
+          ],
+          "date": "2026-07-31",
+          "court": "PadelHaus Jaragua"
+        },
+        {
+          "category": "Masters",
+          "round": "Cuartos de Final",
+          "pair_a": [
+            "Elvir",
+            "Sarmiento"
+          ],
+          "pair_b": [
+            "Riso",
+            "Pelisari"
+          ],
+          "date": "2026-07-31",
+          "court": "PadelHaus Jaragua"
+        }
+      ],
+      "links": [
+        {
+          "label": "Calendario Tournify",
+          "url": "https://tournifyapp.com/live/geelycup-pst1"
+        },
+        {
+          "label": "Resultados en vivo Atrium",
+          "url": "https://atriumhn.com/games"
+        },
+        {
+          "label": "Ranking actualizado (Google Sheets)",
+          "url": "https://docs.google.com/spreadsheets/d/1wic41uR-a6V8ecIJDm0lCepQHuxmWXineC_qvoPGZPQ/edit?gid=1221903257#gid=1221903257"
+        },
+        {
+          "label": "Inscripciones (Google Sheets)",
+          "url": "https://docs.google.com/spreadsheets/d/1myDUrJIzQCbbqGenrNoN1zpRq9wsjbbFP_orupZ3JIo/edit?usp=sharing"
+        },
+        {
+          "label": "Transmisión YouTube (Tiebreak Podcast)",
+          "url": "https://youtube.com/@tiebreakpodcast?si=nBPrHODhQYlxwIL_"
+        },
+        {
+          "label": "Transmisión Final Máster (YouTube)",
+          "url": "https://www.youtube.com/watch?v=bW21weBzn80"
+        }
+      ],
+      "source_groups": [
+        "Geely Open - PST1 - PadelHaus",
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "La final Máster (José Riso / Mariano Pellisari vs Chino Morales / Ivo Alaniz) fue confirmada también en el chat Comunidad Padel Club Honduras el 2/8/2026. El resultado final no consta en texto en los chats."
+    },
+    {
+      "id": "pch-dhl-cup-2026",
+      "name": "DHL Cup 2026",
+      "year": 2026,
+      "start_date": "2026-07-17",
+      "end_date": "2026-07-26",
+      "dates_text": "17–26 de julio de 2026 (10 días; Cuartos 24 jul, Semis 25 jul, Finales domingo 26 jul)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo de 10 días (grupos + cuartos, semifinales y finales)",
+      "registered_count": null,
+      "entry_fee": "Early Bird L 1,250 por persona",
+      "categories": [],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Premios a campeones y subcampeones en post de Instagram",
+      "prizes_by_category": [],
+      "sponsors": [
+        "DHL",
+        "Padel Gear",
+        "Paulaner"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/dhl-cup-2026"
+        },
+        {
+          "label": "Instagram Premios",
+          "url": "https://www.instagram.com/p/DatuuMAnP8s/?igsh=OThodnlvZjhqcHFq"
+        },
+        {
+          "label": "Instagram Finalistas",
+          "url": "https://www.instagram.com/p/DbQ55wGnJ9E/?igsh=M2x3ZWVlcHQ0ajky"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americano-las-rigiosas-3-jun-2026",
+      "name": "Americano \"Las Rigiosas\" (3ra Edición)",
+      "year": 2026,
+      "start_date": "2026-06-18",
+      "end_date": "2026-06-18",
+      "dates_text": "Jueves 18 de junio de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano Femenino",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Femenino"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [
+        {
+          "category": "Femenino",
+          "champion": null,
+          "runner_up": [
+            "Ana Padilla",
+            "Nineth Serrano"
+          ],
+          "third_place": null
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "La foto de las ganadoras del 1er lugar fue omitida en la exportación; 2do lugar confirmado en texto: Ana Padilla y Nineth Serrano."
+    },
+    {
+      "id": "pch-liga-masters-junior-2-2026",
+      "name": "Liga PCH Masters & Junior (2da Edición)",
+      "year": 2026,
+      "start_date": "2026-04-30",
+      "end_date": "2026-06-11",
+      "dates_text": "Abril – 11 de junio de 2026 (Octavos 2 jun; Semifinales 9 jun; Gran Final 11 jun)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras (coordinado por David Rivas)",
+      "tour_circuit": null,
+      "format": "Duplas combinadas: 1 jugador +40 y 1 jugador -40",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Masters & Junior (+40 / -40)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Estrella Galicia",
+        "Cerveza Terra"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [
+        {
+          "category": "Masters & Junior",
+          "round": "Octavos de Final",
+          "pair_a": [
+            "Héctor Guevara",
+            "J.C. Murillo"
+          ],
+          "pair_b": [
+            "JC Suazo",
+            "E. Lacayo"
+          ],
+          "date": "2026-06-02"
+        },
+        {
+          "category": "Masters & Junior",
+          "round": "Octavos de Final",
+          "pair_a": [
+            "O. Torlacoff",
+            "K. Owen"
+          ],
+          "pair_b": [
+            "Octavio Pineda",
+            "Pedro Pineda"
+          ],
+          "date": "2026-06-02"
+        },
+        {
+          "category": "Masters & Junior",
+          "round": "Octavos de Final",
+          "pair_a": [
+            "Manuel López",
+            "A. Álvarez"
+          ],
+          "pair_b": [
+            "Omar Montaldo",
+            "J. Galo"
+          ],
+          "date": "2026-06-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/liga-master-jr-2nda-edici-n"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DXXcrQWjzzL/?igsh=aTBwdDhldDFsb3Zj"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-college-nights-americano-jun-2026",
+      "name": "College Nights – Americano Open",
+      "year": 2026,
+      "start_date": "2026-06-03",
+      "end_date": "2026-06-03",
+      "dates_text": "Miércoles 3 de junio de 2026 (noche)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano universitario con parejas rotativas",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "College / Open"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Premios para finalistas",
+      "prizes_by_category": [],
+      "sponsors": [
+        "Pa' Comer Algo"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/americano-open-college-copy-02d9f2"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DY5IhXZN9ox/?igsh=MW90cWw1OXdkeG5nZQ=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americanos-30-mayo-2026",
+      "name": "Americano 40+ y Americano \"Las Rigiosas\" (2da Edición)",
+      "year": 2026,
+      "start_date": "2026-05-30",
+      "end_date": "2026-05-30",
+      "dates_text": "Sábado 30 de mayo de 2026 (40+ 9:30 AM; Las Rigiosas 2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americanos de 1 día",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "40+",
+        "Femenino (Las Rigiosas 2nd Edition)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americanos-mayo-2026",
+      "name": "Americano Mixto Open (Feriado 1–2 de Mayo 2026)",
+      "year": 2026,
+      "start_date": "2026-05-02",
+      "end_date": "2026-05-02",
+      "dates_text": "Sábado 2 de mayo de 2026 (2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano Mixto (parejas rotativas; el Masculino del 1 de mayo fue cancelado)",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Mixto Open"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "1er lugar: Clase con José Riso | 2do lugar: Kit especial de NutriSpot",
+      "prizes_by_category": [],
+      "sponsors": [
+        "NutriSpot"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/americano-open-masculino-copy-5530d4"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americano-masters-18-abr-2026",
+      "name": "Americano de Masters (18 de abril 2026)",
+      "year": 2026,
+      "start_date": "2026-04-18",
+      "end_date": "2026-04-18",
+      "dates_text": "Sábado 18 de abril de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano Masters",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Masters"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [
+        {
+          "category": "Masters",
+          "champion": [
+            "Alexis Medina",
+            "Julio Arauz"
+          ],
+          "runner_up": null,
+          "third_place": null
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americanos-semana-santa-2026",
+      "name": "Americanos de Semana Santa PCH 2026",
+      "year": 2026,
+      "start_date": "2026-04-02",
+      "end_date": "2026-04-02",
+      "dates_text": "Jueves 2 de abril de 2026 (Semana Santa)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americanos (Femenino B+C pareja fija; Masculino B/C OPEN parejas rotativas; Mixto)",
+      "registered_count": null,
+      "entry_fee": "L 350 por persona",
+      "categories": [
+        "Americano Mixto",
+        "Americano Femenino B+C",
+        "Americano Masculino B/C OPEN"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint Mixto",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/open-mixto--semana-santa"
+        },
+        {
+          "label": "Playbypoint Masculino B+C",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/open-mixto-semana-santa-copy-cf954c"
+        },
+        {
+          "label": "Playbypoint Femenino B+C",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/americano-ss-mixto-open-copy-f62806"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-flor-de-cana-slam-2026",
+      "name": "Flor de Caña Slam 2026",
+      "year": 2026,
+      "start_date": "2026-03-20",
+      "end_date": "2026-03-29",
+      "dates_text": "20–29 de marzo de 2026 (Final Masc 1ra adelantada 28 mar; resto de finales 29 mar)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": "TPPT / PCH Slam",
+      "format": "Fase de grupos + cuartos (27 mar), semis (28 mar) y finales (28–29 mar). Formato piloto A+B en Primera Femenina.",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Masculino Primera",
+        "Masculino Intermedio",
+        "Masculino Principiante",
+        "Primera Femenina (piloto A+B)",
+        "Otras categorías en dashboard"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Ron Flor de Caña",
+        "DropShot"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "Masculino Primera",
+          "round": "Final",
+          "pair_a": [
+            "José Riso",
+            "Varela"
+          ],
+          "pair_b": [
+            "Zuniga",
+            "Hernandez"
+          ],
+          "date": "2026-03-28",
+          "court": "Padel Club Honduras",
+          "time": "8:00 PM"
+        }
+      ],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Live Dashboard (Resultados y Posiciones)",
+          "url": "https://pchfdcslam.netlify.app"
+        },
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/flordecanaslam"
+        },
+        {
+          "label": "Instagram Recap",
+          "url": "https://www.instagram.com/reel/DWmpWo6kgiy/?igsh=M3RyMXVzNDE2dHNm"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Cuenta con dashboard web en vivo (pchfdcslam.netlify.app)."
+    },
+    {
+      "id": "pch-liga-masters-junior-1-2026",
+      "name": "Liga PCH Masters & Junior (1ra Edición)",
+      "year": 2026,
+      "start_date": "2026-01-22",
+      "end_date": "2026-03-18",
+      "dates_text": "22 de enero – 18 de marzo de 2026 (Semifinales 5 mar; Gran Final 18 mar)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Liga semanal los jueves, parejas combinadas Master + Junior",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Masters & Junior"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Estrella Galicia"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Cierre con partido de exhibición de José Riso el 18 de marzo de 2026."
+    },
+    {
+      "id": "pch-americano-21-feb-2026",
+      "name": "Americano PCH (21 de febrero 2026)",
+      "year": 2026,
+      "start_date": "2026-02-21",
+      "end_date": "2026-02-21",
+      "dates_text": "Sábado 21 de febrero de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Imagen de campeones omitida en la exportación de WhatsApp."
+    },
+    {
+      "id": "pch-love-set-padel-3-2026",
+      "name": "Love Set Padel – Third Edition (Torneo Relámpago)",
+      "year": 2026,
+      "start_date": "2026-02-07",
+      "end_date": "2026-02-07",
+      "dates_text": "Sábado 7 de febrero de 2026 (desde 2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo relámpago mixto",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Categoría A",
+        "Categoría B",
+        "Categoría C"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Aperol Spritz"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/love-set-padel-third-edition"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DUB-xaOEghz/?igsh=N3V6cDVvMTNjNzZs"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-two-years-in-play-relampago-2026",
+      "name": "Two Years in Play – Torneo Relámpago (Aniversario 2 años PCH)",
+      "year": 2026,
+      "start_date": "2026-01-17",
+      "end_date": "2026-01-18",
+      "dates_text": "Fin de semana del 17–18 de enero de 2026",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo Relámpago de aniversario",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/torneo-relampago-2-years-in-play"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DTN7Q9tEdhq/?igsh=MTVlM28wMW03d2sxMw=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "copa-caplin-smash-2025",
+      "name": "Copa Caplin 2025",
+      "year": 2025,
+      "start_date": "2025-12-12",
+      "end_date": "2025-12-21",
+      "dates_text": "12–21 de diciembre de 2025 (10 días; Semifinales 20 dic, Finales 21 dic)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Smash Padel Club",
+      "organizer": "Smash Padel Club / Atrium Sports",
+      "tour_circuit": null,
+      "format": "Fase de grupos + eliminatoria directa (8vos Masc B/C con punto de oro; desde 4tos 2 de 3 sets con ventaja)",
+      "registered_count": "254 jugadores inscritos (más de 125 parejas en 7 categorías)",
+      "entry_fee": null,
+      "categories": [
+        "1era Cat Masculino",
+        "2da Cat Masculino",
+        "3era Cat Masculino",
+        "4ta Cat Masculino",
+        "1era Cat Femenino",
+        "2da Cat Femenino",
+        "3era Cat Femenino"
+      ],
+      "prize_purse_total_cash_hnl": 105000,
+      "prize_purse_notes": "L 105,000 en efectivo (L 70,000 a 1ros lugares + L 35,000 a 2dos lugares) + 4,300 Club Credits (CC) para 3ros lugares + premios en especies de co-patrocinadores.",
+      "prizes_by_category": [
+        {
+          "category": "1era Cat Masculino",
+          "first_place_cash_hnl": 15000,
+          "second_place_cash_hnl": 7500,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "2da Cat Masculino",
+          "first_place_cash_hnl": 12000,
+          "second_place_cash_hnl": 6000,
+          "third_place_club_credits": 600
+        },
+        {
+          "category": "3era Cat Masculino",
+          "first_place_cash_hnl": 8000,
+          "second_place_cash_hnl": 4000,
+          "third_place_club_credits": 500
+        },
+        {
+          "category": "4ta Cat Masculino",
+          "first_place_cash_hnl": 5000,
+          "second_place_cash_hnl": 2500,
+          "third_place_club_credits": 500
+        },
+        {
+          "category": "1era Cat Femenino",
+          "first_place_cash_hnl": 12000,
+          "second_place_cash_hnl": 6000,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "2da Cat Femenino",
+          "first_place_cash_hnl": 10000,
+          "second_place_cash_hnl": 5000,
+          "third_place_club_credits": 600
+        },
+        {
+          "category": "3era Cat Femenino",
+          "first_place_cash_hnl": 8000,
+          "second_place_cash_hnl": 4000,
+          "third_place_club_credits": 500
+        }
+      ],
+      "sponsors": [
+        "Caplin Point Laboratories Honduras",
+        "AFP Atlántida",
+        "Banco Atlántida",
+        "504 Express",
+        "Leasing Atlántida",
+        "Amandari",
+        "Makinudo",
+        "Tecnifibre",
+        "Zambos",
+        "Oveja Negra",
+        "Padelspot",
+        "Padel Gear",
+        "Ron Flor de Caña 135 Aniversario",
+        "Therafit",
+        "Betpro",
+        "Super Foods",
+        "Sompopo",
+        "Silsa"
+      ],
+      "podiums": [
+        {
+          "category": "1era Cat Masculino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Raúl Banegas",
+            "Lautaro Pairola"
+          ]
+        },
+        {
+          "category": "2da Cat Masculino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Oscar Torlacoff",
+            "Omar Montaldo"
+          ]
+        },
+        {
+          "category": "3era Cat Masculino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Joshua González",
+            "Héctor Murcia"
+          ]
+        },
+        {
+          "category": "4ta Cat Masculino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Jessem Ortega",
+            "José Anariba"
+          ]
+        },
+        {
+          "category": "1era Cat Femenino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Alexa Chinchilla",
+            "Arianne Chinchilla"
+          ]
+        },
+        {
+          "category": "2da Cat Femenino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Lorenza Lara",
+            "Ana Padilla"
+          ]
+        },
+        {
+          "category": "3era Cat Femenino",
+          "champion": null,
+          "runner_up": null,
+          "third_place": [
+            "Xiomara Guillén",
+            "Dulce Tábora"
+          ]
+        }
+      ],
+      "finals_matchups": [
+        {
+          "category": "1era Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Tato Torres",
+            "Chino Morales"
+          ],
+          "pair_b": [
+            "Nacho Aranda",
+            "Gabriel Zúniga"
+          ],
+          "date": "2025-12-21",
+          "court": "504 Express",
+          "time": "7:00 PM (Turno 5)"
+        },
+        {
+          "category": "2da Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Andres Nazar",
+            "Felipe Ramirez"
+          ],
+          "pair_b": [
+            "Josue Palma",
+            "Wilmer Alonso"
+          ],
+          "date": "2025-12-21",
+          "court": "504 Express",
+          "time": "Turno 3"
+        },
+        {
+          "category": "3era Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Fredy Hernandez",
+            "Gerson Castellanos"
+          ],
+          "pair_b": [
+            "Roberto Aviles",
+            "Gabriel Turcios"
+          ],
+          "date": "2025-12-21",
+          "court": "Banco Atlántida",
+          "time": "Turno 3"
+        },
+        {
+          "category": "4ta Cat Masculino",
+          "round": "Final",
+          "pair_a": [
+            "Diego Mairena",
+            "Angel Bates"
+          ],
+          "pair_b": [
+            "Orlando Hernandez",
+            "Lucas Vijil"
+          ],
+          "date": "2025-12-21",
+          "court": "Banco Atlántida",
+          "time": "Turno 4"
+        },
+        {
+          "category": "1era Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Anita Larios",
+            "Pia Sierra"
+          ],
+          "pair_b": [
+            "Fatima Murphy",
+            "Pame Sierra"
+          ],
+          "date": "2025-12-21",
+          "court": "504 Express",
+          "time": "Turno 4"
+        },
+        {
+          "category": "2da Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Dani Quan",
+            "Ileana Aguilar"
+          ],
+          "pair_b": [
+            "Isabella Juarez",
+            "Martha Zavala"
+          ],
+          "date": "2025-12-21",
+          "court": "504 Express",
+          "time": "Turno 2"
+        },
+        {
+          "category": "3era Cat Femenino",
+          "round": "Final",
+          "pair_a": [
+            "Sofia Pineda",
+            "Ana Paula Romano"
+          ],
+          "pair_b": [
+            "Alexa Abate",
+            "Belkis Osorto"
+          ],
+          "date": "2025-12-21",
+          "court": "504 Express",
+          "time": "Turno 1"
+        }
+      ],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Calendario y llaves (Google Sheets)",
+          "url": "https://docs.google.com/spreadsheets/d/1jglKzvzh7FwYdZvs2XzVKAVVZKwVVMgbZdvfl7cu8WE/edit?usp=sharing"
+        },
+        {
+          "label": "Resultados Atrium",
+          "url": "https://torneo.atriumhn.com/"
+        },
+        {
+          "label": "Live partidos Atrium",
+          "url": "https://torneo.atriumhn.com/games"
+        },
+        {
+          "label": "Transmisión finales YouTube (Cancha 504)",
+          "url": "https://youtube.com/live/GG-GCrknxpo"
+        },
+        {
+          "label": "Instagram Reel",
+          "url": "https://www.instagram.com/reel/DSn5HT7GPi3/?igsh=MXZrc2N0b3pyOGxzNQ=="
+        }
+      ],
+      "source_groups": [
+        "Copa Caplin - Smash Padel"
+      ],
+      "status": "completado",
+      "notes": "Constan todos los ganadores de 3er lugar en las 7 categorías, todos los finalistas y la bolsa oficial completa. Los campeones/subcampeones de las finales no fueron escritos en texto en el chat."
+    },
+    {
+      "id": "pch-americano-padre-hijo-dic-2025",
+      "name": "Americano Padre-Hijo Christmas Edition (2da Edición)",
+      "year": 2025,
+      "start_date": "2025-12-20",
+      "end_date": "2025-12-20",
+      "dates_text": "Sábado 20 de diciembre de 2025 (10:00 AM – 2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano familiar Padre-Hijo (premiación 1er y 2do lugar)",
+      "registered_count": null,
+      "entry_fee": "L 500 por persona",
+      "categories": [
+        "Padre-Hijo"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/padre-e-hijo"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "copa-toyota-bounce-pst-2025",
+      "name": "Copa Toyota – Bounce (Último torneo PST 2025)",
+      "year": 2025,
+      "start_date": "2025-11-14",
+      "end_date": "2025-11-23",
+      "dates_text": "14–23 de noviembre de 2025 (Finales domingo 23 de noviembre)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "San Pedro Sula",
+      "club_venue": "Bounce Moderna (Bounce Padel Club)",
+      "organizer": "Bounce Padel Club / Atrium Sports",
+      "tour_circuit": "PST Tour 2025 (último torneo del año)",
+      "format": "Fase de grupos + eliminatoria directa (siembras por ranking PST Tour)",
+      "registered_count": "Más de 250 inscripciones",
+      "entry_fee": null,
+      "categories": [],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Toyota"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Listado de inscripciones y ranking (Google Sheets)",
+          "url": "https://docs.google.com/spreadsheets/d/1j2KyI3bohBPy0nDeLFQ4LIRsKEZQOzPQRkJE320VvSU/edit?usp=sharing"
+        },
+        {
+          "label": "Calendario Tournify",
+          "url": "https://www.tournify.es/live/copatoyota"
+        },
+        {
+          "label": "Livescore Atrium",
+          "url": "https://atriumhn.com/games"
+        }
+      ],
+      "source_groups": [
+        "Copa Toyota - Bounce"
+      ],
+      "status": "completado",
+      "notes": "Chat exportado sin archivos multimedia; contiene los enlaces oficiales de inscripciones (Google Sheets), Tournify y Atrium."
+    },
+    {
+      "id": "pch-jetstereo-slam-2025",
+      "name": "End of Year – Jetstereo Slam powered by JBL",
+      "year": 2025,
+      "start_date": "2025-11-07",
+      "end_date": "2025-11-16",
+      "dates_text": "7–16 de noviembre de 2025 (Finales domingo 16 de noviembre desde 2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": "PCH Slam",
+      "format": "Fase de grupos + cuartos, semifinales, 3er lugar y finales",
+      "registered_count": null,
+      "entry_fee": "L 1,500 p/p (Early Bird L 1,250 hasta 27 oct)",
+      "categories": [
+        "1era Masculino",
+        "2da Masculino",
+        "3ra Masculino",
+        "4ta Masculino",
+        "+40 Masculino",
+        "1era Femenino",
+        "2da Femenino",
+        "3ra Femenino"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Jetstereo",
+        "JBL",
+        "Ron Flor de Caña",
+        "Padelspot",
+        "Estrella Galicia",
+        "Pa' Comer Algo",
+        "Power",
+        "Ficohsa",
+        "Pronto",
+        "Toyota"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "Masculino (Final Cancha Ficohsa Turno 5)",
+          "round": "Final",
+          "pair_a": [
+            "Raul Banegas",
+            "Tato Torres"
+          ],
+          "pair_b": [
+            "Gabriel Zuniga",
+            "Nacho Aranda"
+          ],
+          "date": "2025-11-16",
+          "court": "Ficohsa"
+        },
+        {
+          "category": "Femenino (Final Cancha Ficohsa Turno 4)",
+          "round": "Final",
+          "pair_a": [
+            "Pamela Sierra",
+            "Pia Sierra"
+          ],
+          "pair_b": [
+            "Gloria Cruz",
+            "Gaby del Campo"
+          ],
+          "date": "2025-11-16",
+          "court": "Ficohsa"
+        },
+        {
+          "category": "Masculino (Final Cancha Ficohsa Turno 3)",
+          "round": "Final",
+          "pair_a": [
+            "Raul Suazo",
+            "Josue Palma"
+          ],
+          "pair_b": [
+            "David Perdomo",
+            "Jose Flores"
+          ],
+          "date": "2025-11-16",
+          "court": "Ficohsa"
+        },
+        {
+          "category": "Femenino (Final Cancha Ficohsa Turno 2)",
+          "round": "Final",
+          "pair_a": [
+            "Lorenza Lara",
+            "Isabella Juarez"
+          ],
+          "pair_b": [
+            "Martha Zavala",
+            "Nelly Pineda"
+          ],
+          "date": "2025-11-16",
+          "court": "Ficohsa"
+        },
+        {
+          "category": "Masculino (Final Cancha Ficohsa Turno 1)",
+          "round": "Final",
+          "pair_a": [
+            "Roberto Aviles",
+            "Carlos Gallardo"
+          ],
+          "pair_b": [
+            "Ricardo Diaz",
+            "Gabriel Hernandez"
+          ],
+          "date": "2025-11-16",
+          "court": "Ficohsa"
+        },
+        {
+          "category": "+40 Masculino (Final Cancha Pronto Turno 2)",
+          "round": "Final",
+          "pair_a": [
+            "Oscar Torlacoff",
+            "Omar Montaldo"
+          ],
+          "pair_b": [
+            "Alberto Lainez",
+            "Manuel Lopez"
+          ],
+          "date": "2025-11-16",
+          "court": "Pronto"
+        },
+        {
+          "category": "Masculino (Final Cancha Pronto Turno 3)",
+          "round": "Final",
+          "pair_a": [
+            "Jorge Sierra",
+            "Rober Gernat"
+          ],
+          "pair_b": [
+            "Valentin Mejia",
+            "Jose Vijil"
+          ],
+          "date": "2025-11-16",
+          "court": "Pronto"
+        },
+        {
+          "category": "Femenino (Final Cancha Pronto Turno 4)",
+          "round": "Final",
+          "pair_a": [
+            "Maria Gabriela Pineda",
+            "Maria Fernandez"
+          ],
+          "pair_b": [
+            "Ana Paula Romano",
+            "Sofia Pineda"
+          ],
+          "date": "2025-11-16",
+          "court": "Pronto"
+        }
+      ],
+      "other_notable_matchups": [
+        {
+          "category": "Masculino 1era (3er lugar)",
+          "round": "3er Lugar",
+          "pair_a": [
+            "Kike Lacayo",
+            "Junior Mendez"
+          ],
+          "pair_b": [
+            "Pablo Tellier",
+            "Jose Ramirez"
+          ],
+          "date": "2025-11-16",
+          "court": "Pronto"
+        }
+      ],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/jetstereoslam"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DQIX_22D7DR/?igsh=MWx6c2h6bGc1Mm9xaw=="
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Todos los enfrentamientos de finales y 3er lugar del domingo 16 de noviembre fueron verificados en el arte oficial (00000455)."
+    },
+    {
+      "id": "pch-padel-teams-battle-oct-2025",
+      "name": "Padel Teams Battle 2025",
+      "year": 2025,
+      "start_date": "2025-10-03",
+      "end_date": "2025-10-12",
+      "dates_text": "Principiantes: 3–5 de octubre 2025 | Intermedio & Avanzados: 10–12 de octubre 2025",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras (coordinado por Sofi Clare)",
+      "tour_circuit": null,
+      "format": "Equipos mixtos de 4 jugadores (2 hombres + 2 mujeres)",
+      "registered_count": null,
+      "entry_fee": "L 2,000 por equipo",
+      "categories": [
+        "Principiantes",
+        "Intermedio & Avanzados"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint Principiantes",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/padel-team-battle--principiantes"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-mixed-padel-cup-2025",
+      "name": "Mixed Padel Cup (1ra Edición) presentada por Betcris",
+      "year": 2025,
+      "start_date": "2025-09-08",
+      "end_date": "2025-09-13",
+      "dates_text": "8–13 de septiembre de 2025 (6 días; Finales sábado 13 de septiembre)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo mixto de 6 días",
+      "registered_count": null,
+      "entry_fee": "L 1,250 por persona",
+      "categories": [
+        "Categoría A (Mixto)",
+        "Categoría B (Mixto)",
+        "Categoría C (Mixto)"
+      ],
+      "prize_purse_total_cash_hnl": 36000,
+      "prize_purse_notes": "L 36,000 en efectivo (L 24,000 a 1ros lugares + L 12,000 a 2dos lugares) + Kit NutriSpot (L 2,000), Gift Card NUMA (L 500), Pack de Jugos Mood y Cerveza 1906 / Estrella Galicia.",
+      "prizes_by_category": [
+        {
+          "category": "Categoría A (Mixto)",
+          "first_place_cash_hnl": 10000,
+          "second_place_cash_hnl": 5000
+        },
+        {
+          "category": "Categoría B (Mixto)",
+          "first_place_cash_hnl": 8000,
+          "second_place_cash_hnl": 4000
+        },
+        {
+          "category": "Categoría C (Mixto)",
+          "first_place_cash_hnl": 6000,
+          "second_place_cash_hnl": 3000
+        }
+      ],
+      "sponsors": [
+        "Betcris",
+        "Padelspot / NutriSpot",
+        "Mood",
+        "Estrella Galicia",
+        "Numa",
+        "Tecnifibre"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Playbypoint",
+          "url": "https://padelclubhonduras.playbypoint.com/programs/mixed-padel-cup"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DN05NAfYlMo/?igsh=bTN5amc1OWE2M3Nx"
+        }
+      ],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Primer torneo mixto de 6 días en Padel Club Honduras."
+    },
+    {
+      "id": "copa-auto-excel-og-padel-2025",
+      "name": "Copa Auto Excel (Copa Excel – OG Padel)",
+      "year": 2025,
+      "start_date": "2025-08-29",
+      "end_date": "2025-09-07",
+      "dates_text": "29 de agosto – 7 de septiembre de 2025 (Cuartos 5 sep; Semis/Finales 6–7 sep)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "OG Padel Club",
+      "organizer": "OG Padel Club / Atrium Sports",
+      "tour_circuit": null,
+      "format": "Fase de grupos (2 sets a 6 sin AD + match tie-break a 10); desde 4tos de final 2 de 3 sets completos con AD",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Rifa de 3 Seguros contra Accidentes por 1 año cortesía de Aseguro; terapias Therafit; Padel Pong Estrella Galicia; casillero Encargho Express.",
+      "prizes_by_category": [],
+      "sponsors": [
+        "Auto Excel",
+        "Aseguro",
+        "Estrella Galicia",
+        "Therafit",
+        "Encargho Express"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Scoreboard en vivo Atrium",
+          "url": "https://atriumhn.com/games"
+        },
+        {
+          "label": "Matchi.tv Cancha Estadio (Finales 7 sep)",
+          "url": "https://matchi.tv/watch?s=98xhpuseqzo"
+        }
+      ],
+      "source_groups": [
+        "Torneo Auto Excel OG"
+      ],
+      "status": "completado",
+      "notes": "Incluye PDF de reglamento oficial (7 páginas) y calendario PDF del sábado 30 de agosto. Resultados y ganadores no fueron escritos en texto en el chat."
+    },
+    {
+      "id": "pch-40-masters-team-cup-2025",
+      "name": "40+ Masters Team Cup 2025",
+      "year": 2025,
+      "start_date": null,
+      "end_date": "2025-09-03",
+      "dates_text": "Gran Final miércoles 3 de septiembre de 2025 (6:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Torneo por equipos +40",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "+40 Masters (Equipos)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": null,
+      "prizes_by_category": [],
+      "sponsors": [
+        "Cable Color",
+        "4 A Solutions",
+        "La Rivera",
+        "Canchas Deportivas de Honduras",
+        "Navitek"
+      ],
+      "podiums": [],
+      "finals_matchups": [
+        {
+          "category": "+40 Masters",
+          "round": "Gran Final",
+          "pair_a": [
+            "Omar Montaldo",
+            "Oscar Torlacoff (Navitek)"
+          ],
+          "pair_b": [
+            "Miguel Flores",
+            "Fito Raquel (4 A Solutions)"
+          ],
+          "date": "2025-09-03",
+          "court": "Padel Club Honduras",
+          "time": "6:00 PM"
+        }
+      ],
+      "other_notable_matchups": [],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": null
+    },
+    {
+      "id": "pch-americano-express-ago-2025",
+      "name": "Americano Express – Masculino Avanzado (con Joaquín Saura)",
+      "year": 2025,
+      "start_date": "2025-08-16",
+      "end_date": "2025-08-16",
+      "dates_text": "Sábado 16 de agosto de 2025 (2:00 PM)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Padel Club Honduras",
+      "organizer": "Padel Club Honduras",
+      "tour_circuit": null,
+      "format": "Americano Express (formato rápido rotativo; incluyó participación de Joaquín Saura, campeón Fabrice Pastor 500 2024)",
+      "registered_count": null,
+      "entry_fee": "L 500 por persona",
+      "categories": [
+        "Masculino Avanzado (e intermedios altos)"
+      ],
+      "prize_purse_total_cash_hnl": null,
+      "prize_purse_notes": "Kit de bienvenida Betcris",
+      "prizes_by_category": [],
+      "sponsors": [
+        "Betcris",
+        "Flor de Caña",
+        "Estrella Galicia"
+      ],
+      "podiums": [],
+      "finals_matchups": [],
+      "other_notable_matchups": [
+        {
+          "category": "Exhibición",
+          "round": "Exhibition Match",
+          "pair_a": [
+            "Nacho Aranda",
+            "Denis Novello"
+          ],
+          "pair_b": [
+            "Joaquín Saura",
+            "Álvaro Jofré"
+          ],
+          "date": "2025-08-15",
+          "court": "Padel Club Honduras",
+          "time": "7:30 PM"
+        }
+      ],
+      "links": [],
+      "source_groups": [
+        "Comunidad Padel Club Honduras"
+      ],
+      "status": "completado",
+      "notes": "Parte de la agenda del 14–16 de agosto 2025 con clínicas y partido de exhibición con Joaquín Saura."
+    },
+    {
+      "id": "copa-atlantida-smash-2025",
+      "name": "Copa Atlántida 2025",
+      "year": 2025,
+      "start_date": "2025-08-03",
+      "end_date": "2025-08-10",
+      "dates_text": "Agosto 2025 (chat activo 3–10 de agosto; Semifinales sábado 9 ago, Finales domingo 10 de agosto)",
+      "scope": "nacional",
+      "country": "Honduras",
+      "city": "Tegucigalpa",
+      "club_venue": "Smash Padel Club",
+      "organizer": "Smash Padel Club",
+      "tour_circuit": null,
+      "format": "Fase de grupos + llaves eliminatorias + partidos por 3er lugar y finales",
+      "registered_count": null,
+      "entry_fee": null,
+      "categories": [
+        "Avanzado Masculino",
+        "Intermedio Masculino",
+        "Principiante Masculino",
+        "Avanzado Femenino",
+        "Intermedio Femenino",
+        "Principiante Femenino"
+      ],
+      "prize_purse_total_cash_hnl": 100500,
+      "prize_purse_notes": "L 100,500 en efectivo (L 67,000 a 1ros lugares + L 33,500 a 2dos lugares) + 4,800 Club Credits (800 CC a cada 3er lugar) + gift cards Padel Gear, Numa, kits Nutrispot/Padelspot, Therafit, Flor de Caña 15 años, Gelazul y Café Apapuerta.",
+      "prizes_by_category": [
+        {
+          "category": "Avanzado Masculino",
+          "first_place_cash_hnl": 15000,
+          "second_place_cash_hnl": 7500,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "Intermedio Masculino",
+          "first_place_cash_hnl": 12000,
+          "second_place_cash_hnl": 6000,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "Principiante Masculino",
+          "first_place_cash_hnl": 10000,
+          "second_place_cash_hnl": 5000,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "Avanzado Femenino",
+          "first_place_cash_hnl": 12000,
+          "second_place_cash_hnl": 6000,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "Intermedio Femenino",
+          "first_place_cash_hnl": 10000,
+          "second_place_cash_hnl": 5000,
+          "third_place_club_credits": 800
+        },
+        {
+          "category": "Principiante Femenino",
+          "first_place_cash_hnl": 8000,
+          "second_place_cash_hnl": 4000,
+          "third_place_club_credits": 800
+        }
+      ],
+      "sponsors": [
+        "Banco Atlántida",
+        "AFP Atlántida",
+        "Leasing Atlántida",
+        "504 Express",
+        "Padelspot / Nutrispot",
+        "Numa",
+        "Tecnifibre",
+        "Café Apapuerta",
+        "Therafit",
+        "Padel Gear",
+        "Gelazul",
+        "Ron Flor de Caña"
+      ],
+      "podiums": [
+        {
+          "category": "Avanzado Masculino",
+          "champion": [
+            "Nacho Aranda",
+            "Gabriel Zúniga"
+          ],
+          "runner_up": [
+            "Denis Novello",
+            "Marcos Junco"
+          ],
+          "third_place": [
+            "Pedro Pineda",
+            "Raúl Banegas"
+          ]
+        },
+        {
+          "category": "Intermedio Masculino",
+          "champion": [
+            "Sebastián Funes",
+            "Mario Richmagui"
+          ],
+          "runner_up": [
+            "Diego Palacios",
+            "Roberto Figueroa"
+          ],
+          "third_place": [
+            "Andrés Nazar",
+            "Christian Castillo"
+          ]
+        },
+        {
+          "category": "Principiante Masculino",
+          "champion": [
+            "José Bueso",
+            "Pavel Vasquez"
+          ],
+          "runner_up": [
+            "David Rivas",
+            "Nick Hernandez"
+          ],
+          "third_place": [
+            "Jeremy Galo",
+            "Marlon Duarte"
+          ]
+        },
+        {
+          "category": "Avanzado Femenino",
+          "champion": [
+            "Pamela Sierra",
+            "Arianne Chinchilla"
+          ],
+          "runner_up": [
+            "Eloísa Sarmiento",
+            "Gloria Cruz"
+          ],
+          "third_place": [
+            "Pia Sierra",
+            "Anita Larios"
+          ]
+        },
+        {
+          "category": "Intermedio Femenino",
+          "champion": [
+            "Nelly Pineda",
+            "Martha Zavala"
+          ],
+          "runner_up": [
+            "Isabella Juarez",
+            "Miriam Khury"
+          ],
+          "third_place": [
+            "Lorenza Lara",
+            "Tatiana Burgos"
+          ]
+        },
+        {
+          "category": "Principiante Femenino",
+          "champion": [
+            "Andrea Hernández",
+            "Rocio Díaz"
+          ],
+          "runner_up": [
+            "Silvia Vallecillos",
+            "Alexa Abate"
+          ],
+          "third_place": [
+            "Mary Lacayo",
+            "Sarah Serrano"
+          ]
+        }
+      ],
+      "finals_matchups": [],
+      "other_notable_matchups": [],
+      "links": [
+        {
+          "label": "Instagram Reel",
+          "url": "https://www.instagram.com/reel/DNO3VIgh__A/?igsh=b3ZlcGg2MmIxeGdr"
+        }
+      ],
+      "source_groups": [
+        "Copa Atlántida"
+      ],
+      "status": "completado",
+      "notes": "Podios completos (1º, 2º y 3º lugar) y bolsa de premios verificados para las 6 categorías."
+    }
+  ]
+}
